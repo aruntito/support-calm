@@ -2,7 +2,7 @@
 
 Handle customer support that calms people and fixes root causes. Use when replying to angry customers, refunds, outages, complaints or repeated tickets. Covers answer the actual problem first, in plain words, with what happens; own the mistake without blaming the customer, the system or a; give the remedy in the first reply where policy allows; never promise a fix time you do not control. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/support-calm
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use support-calm when replying to angry customers, refunds, outages, complaints 
 
 **Who:** Anyone doing this work with an AI agent, especially when replying to angry customers, refunds, outages, complaints or repeated tickets, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Answer the actual problem first, in plain words, with what happens next and when. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Answer the actual problem first, in plain words, with what happens next and when. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when replying to angry customers, refunds, outages, complaints or repeated tickets. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in support calm must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are replying to angry customers, refunds, outages, complaints or repeated tickets. A careful run:
 
-1. Answer the actual problem first, in plain words, with what happens next and when.
-2. Own the mistake without blaming the customer, the system or a colleague.
-3. Give the remedy in the first reply where policy allows: refund, fix, workaround.
-4. Never promise a fix time you do not control; promise an update time you do.
-5. Tag repeat tickets by root cause and feed them to product weekly.
-6. Close the loop after resolution; check the fix worked for them.
+1. Answer the actual problem first, in plain words, with what happens next and when.. Evidence noted before moving on.
+2. Own the mistake without blaming the customer, the system or a colleague.. Evidence noted before moving on.
+3. Give the remedy in the first reply where policy allows: refund, fix, workaround.. Evidence noted before moving on.
+4. Never promise a fix time you do not control; promise an update time you do.. Evidence noted before moving on.
+5. Tag repeat tickets by root cause and feed them to product weekly.. Evidence noted before moving on.
+6. Close the loop after resolution; check the fix worked for them.. Evidence noted before moving on.
 
-The output is the support calm result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the support-calm result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A calm, specific reply beats a fast template every time.
-- Support tickets are product research people paid to give you.
-- Teach the reflex: problem first, remedy fast, root cause logged.
+- Ignoring this rule: a calm, specific reply beats a fast template every time.
+- Ignoring this rule: support tickets are product research people paid to give you.
+- Ignoring this rule: teach the reflex: problem first, remedy fast, root cause logged.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the support calm result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 604 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 603 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for support calm: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the support calm work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- A calm, specific reply beats a fast template every time.
-- Support tickets are product research people paid to give you.
-- Teach the reflex: problem first, remedy fast, root cause logged.
+- Rushing past step 1 (answer the actual problem first, in plain words, with what happens next and when.) because the output already looks finished.
+- Rushing past step 2 (own the mistake without blaming the customer, the system or a colleague.) because the output already looks finished.
+- Rushing past step 3 (give the remedy in the first reply where policy allows: refund, fix, workaround.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For support-calm, first protect what cannot be r
 
 Pair support-calm with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
